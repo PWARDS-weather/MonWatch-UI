@@ -23,10 +23,16 @@
 # You should have received a copy of the GNU General Public License
 # along with this program. If not, see <https://www.gnu.org/licenses/>.
 #
-# See also: https://www.apache.org/licenses/LICENSE-2.0
-#
 # Copyright (C) 2025-2026 PWARDS-weather (Pasacao Weather Atmospheric
 # and Real-Time Data System)
+#
+# SPDX-License-Identifier: GPL-3.0-or-later
+#
+# Official copies are only those published by PWARDS-weather at
+# https://github.com/PWARDS-weather/MonWatch-UI
+# PWARDS-weather is not liable for modified files, repacks, or copies that
+# were not downloaded from that official GitHub repository, including harm
+# from hacking or malware in unofficial builds. See README.md.
 # =============================================================================
 
 

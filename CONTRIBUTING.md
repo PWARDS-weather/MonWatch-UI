@@ -113,6 +113,27 @@ If you're looking for somewhere to start, these are current priorities:
 
 ---
 
+
+---
+
+## License
+
+Contributions to the official repository are accepted under **GPL-3.0-or-later**, the same license as the rest of MonWatch-UI.
+
+## Telling the maintainers (a courtesy, not a license term)
+
+You do **not** need permission, and you do **not** have to email us, before you fork, modify, or redistribute MonWatch-UI under the GPL. Not notifying PWARDS-weather is not a license violation and does not make a GPL-compliant copy unauthorized.
+
+If you want a change included in the official project, open a pull request or write to pwards.sci@gmail.com. Maintainers review official contributions for correctness and safety. That review applies only to what gets merged here. It is not a condition on anyone else's right to use or share the program.
+
+## Unofficial or modified copies
+
+PWARDS-weather is not liable for modified files or builds that were not downloaded from the official GitHub repository:
+
+https://github.com/PWARDS-weather/MonWatch-UI
+
+Copies from anywhere else, including modified files, repacks, and mirrors, might contain malware or be altered for hacking. Damage from those copies is not PWARDS-weather's responsibility.
+
 ## Questions?
 
 Open an issue or reach out via the [PWARDS Facebook page](https://www.facebook.com/share/14ShA5G2Wcv/).

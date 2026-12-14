@@ -318,7 +318,7 @@ Contributions are welcome! To get started:
 4. Make your changes, run `ruff check` + `ruff format` on your files, and test them
 5. Open a Pull Request with a clear description of what you changed
 
-**Important**: Before submitting modifications, please review the [Developer Notification Policy](#license) below.
+**Important**: You do not need permission to modify or share this program under the GPL. To get a change into the official repo, open a pull request. Copies that did not come from this GitHub repository are not our responsibility — see [License](#license).
 
 For bugs or feature requests, please [open an issue](https://github.com/PWARDS-weather/MonWatch-UI/issues).
 
@@ -341,26 +341,23 @@ whole community benefit.
 
 ## License
 
-This project is **dual-licensed** under the Apache License, Version 2.0, and the GNU General Public License, Version 3.0.
+MonWatch-UI is licensed under the **GNU General Public License v3.0 or later** only (`GPL-3.0-or-later`).
 
-You may use, modify, and distribute this software under the terms of either license, provided that:
-- Any distributed modifications remain open-source
-- You comply with both licenses where applicable
-- You retain this copyright notice and license headers in all copies
+You may use, study, modify, and share it under that license. Distributed modifications must stay under the GPL, and you must keep the copyright and license notices. You do **not** have to notify PWARDS-weather first. Failing to notify us is not a license violation.
 
-See [LICENSE](LICENSE) for the full text of both licenses.
+The Apache License does not apply. See [LICENSE](LICENSE) for the GPL text, and [CONTRIBUTING.md](CONTRIBUTING.md) if you want a change in the official project.
 
-### Developer Notification Policy
+### Official copies, and copies that are not ours
 
-**Important**: As a condition of this open-source license, any party intending to modify, redistribute, or create derivative works of this software **must formally notify the principal developers** prior to such modification or redistribution.
+The only official source is the repository published by PWARDS-weather:
 
-**Notification must be sent via:**
-- Email to: **pwards.sci@gmail.com**
-- Official GitHub issue/pull request at: https://github.com/PWARDS-weather/MonWatch-UI
+https://github.com/PWARDS-weather/MonWatch-UI
 
-**Failure to provide notification constitutes unauthorized modification and distribution, which violates the terms of this license.**
+That includes source you clone from that page and files attached to its GitHub releases.
 
-This policy applies to all users, contributors, and distributors of MonWatch-UI.
+**PWARDS-weather is not liable for modified files, installers, repacks, forks, or any other copy that was not downloaded from that official GitHub page.** Unofficial or modified builds can be changed to include malware, or altered and used for hacking. Harm from those copies — including broken systems, stolen accounts, lost data, or misuse — is not PWARDS-weather's responsibility. If you did not get the program from the link above, do not trust it.
+
+This notice does not add a condition to the GPL. You may still modify and redistribute under GPL-3.0-or-later. It says who is responsible when a copy did not come from us. The GPL also gives the program with no warranty; see sections 15 and 16 of [LICENSE](LICENSE).
 
 ---
 
