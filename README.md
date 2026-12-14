@@ -349,13 +349,13 @@ The Apache License does not apply. See [LICENSE](LICENSE) for the GPL text, and 
 
 ### Official copies, and copies that are not ours
 
-The only official source is the repository published by PWARDS-weather:
+Official copies are files PWARDS-weather itself publishes. That means this GitHub repository, including its releases:
 
 https://github.com/PWARDS-weather/MonWatch-UI
 
-That includes source you clone from that page and files attached to its GitHub releases.
+and any other download page PWARDS-weather actually operates.
 
-**PWARDS-weather is not liable for modified files, installers, repacks, forks, or any other copy that was not downloaded from that official GitHub page.** Unofficial or modified builds can be changed to include malware, or altered and used for hacking. Harm from those copies — including broken systems, stolen accounts, lost data, or misuse — is not PWARDS-weather's responsibility. If you did not get the program from the link above, do not trust it.
+**PWARDS-weather is not liable for modified files that were not downloaded from official PWARDS or that GitHub page.** Those builds can be changed to include malware, or altered and used for hacking. Harm from them — including broken systems, stolen accounts, lost data, or misuse — is not PWARDS-weather's responsibility. If a modified copy did not come from official PWARDS or the GitHub page above, do not trust it.
 
 This notice does not add a condition to the GPL. You may still modify and redistribute under GPL-3.0-or-later. It says who is responsible when a copy did not come from us. The GPL also gives the program with no warranty; see sections 15 and 16 of [LICENSE](LICENSE).
 

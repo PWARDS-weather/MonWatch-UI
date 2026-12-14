@@ -28,11 +28,11 @@
 #
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
-# Official copies are only those published by PWARDS-weather at
-# https://github.com/PWARDS-weather/MonWatch-UI
-# PWARDS-weather is not liable for modified files, repacks, or copies that
-# were not downloaded from that official GitHub repository, including harm
-# from hacking or malware in unofficial builds. See README.md.
+# Official downloads are this GitHub repository and other files PWARDS-weather
+# itself publishes: https://github.com/PWARDS-weather/MonWatch-UI
+# PWARDS-weather is not liable for modified files that were not downloaded
+# from official PWARDS or that GitHub page, including harm from hacking
+# or malware in those builds. See README.md.
 # =============================================================================
 
 
